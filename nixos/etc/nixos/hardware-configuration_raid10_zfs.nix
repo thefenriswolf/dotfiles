@@ -47,7 +47,6 @@
       #  "zenpower"
     ];
     # extraModulePackages = [ config.boot.kernelPackages.zenpower ];
-    kernelPackages = pkgs.linuxPackages_7_2;
 
     kernelParams = [
       "quiet"

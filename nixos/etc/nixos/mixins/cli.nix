@@ -9,6 +9,7 @@
     eza
     lsd
     dust
+    mtr
     eva
     xcp
     procs
@@ -495,14 +496,14 @@
     '';
     shellAliases = {
       ssh = "TERM=xterm-256color ssh";
-      # l = "ls -lisah";
-      l = "eza -a -1 -l -s time -r --git -h";
-      ls = "lsd";
+      l = "eza -a -1 -l -s time -r --git -h --icons auto";
+      traceroute = "mtr";
+      ls = "lsd --icon auto";
       sl = "ls -lorths";
       pq = "pueue";
       sd = "run0 --background=41";
       emacs = "emacs -nw";
-      tree = "exa --tree";
+      tree = "lsd --tree --icon auto";
       diff = "difft";
       nvimperf = "nvim --startuptime /tmp/nvperf.log";
       find = "fd";

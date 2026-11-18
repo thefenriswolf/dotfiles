@@ -58,8 +58,7 @@
     "mitigations=off"
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_7_2;
-
+  # boot.kernelPackages = pkgs.linuxPackages_7_2;
   boot.supportedFilesystems = [
     "zfs"
     "vfat"

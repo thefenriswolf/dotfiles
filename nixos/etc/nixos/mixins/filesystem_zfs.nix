@@ -1,5 +1,15 @@
-{ pkgs, ... }:
-
+{
+  pkgs,
+  ...
+}:
+let
+  ztop = import ./custom-packages/ztop.nix { inherit pkgs; };
+  unstable = import <nixos-unstable> {
+    config = {
+      allowUnfree = true;
+    };
+  };
+in
 {
   #######
   # ZFS #
@@ -124,6 +134,7 @@
       httm
 
       # zfs
+      ztop
       sanoid
       zfs-prune-snapshots
     ];

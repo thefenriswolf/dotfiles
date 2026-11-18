@@ -437,16 +437,16 @@
           nixd.enable = true;
           lua_ls.enable = true;
           gopls.enable = true;
-          harper_ls.enable = true;
+          jdtls.enable = true;
+          marksman.enable = true;
+          harper_ls.enable = true; # spellcheck
           nimls.enable = false;
           kotlin_language_server.enable = false;
-          jdtls.enable = false;
           elixirls.enable = false;
           gleam.enable = false;
           crystalline.enable = false;
-          marksman.enable = true;
           clojure_lsp.enable = false;
-          ols.enable = true;
+          ols.enable = false;
           omnisharp = {
             enable = false;
             cmd = [
@@ -509,6 +509,7 @@
               __unkeyed-2 = "prettier";
               stop_after_first = true;
             };
+            xml = [ "xmllint" ];
           };
           format_on_save = {
             timeout_ms = 10000;

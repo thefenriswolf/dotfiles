@@ -23,7 +23,7 @@
       onCalendar = "weekly";
     };
     packages = [
-      "org.gnome.Epiphany"
+      "re.sonny.Tangram"
       "com.github.tchx84.Flatseal"
       "io.github.giantpinkrobots.flatsweep"
       "org.zotero.Zotero"

@@ -5,8 +5,8 @@
     rsync
     openvpn
     nmap
-    medusa
-    metasploit
+    # medusa
+    # metasploit
     nethogs
   ];
 

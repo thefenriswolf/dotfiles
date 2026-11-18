@@ -6,6 +6,13 @@
 }:
 
 {
+
+  systemd.tmpfiles = {
+    rules = [
+      "r /home/ro/Downloads/autodelete/* - - - -"
+    ];
+  };
+
   boot.tmp.cleanOnBoot = true;
   services.gnome.gnome-keyring.enable = true;
   services.clamav = {

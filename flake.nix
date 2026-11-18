@@ -13,6 +13,10 @@
     nur.url = "github:nix-community/nur";
     wrappers.url = "github:lassulus/wrappers";
     nixvim.url = "github:nix-community/nixvim/nixos-26.05";
+    # stylix = {
+    #   url = "github:nix-community/stylix";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     disko = {
       url = "github:nix-community/disko/latest";
@@ -25,6 +29,7 @@
       self,
       nixpkgs,
       nixvim,
+      # stylix,
       nix-flatpak,
       nixos-hardware,
       disko,
@@ -48,7 +53,6 @@
             ./nixos/etc/nixos/configuration.nix
             ./nixos/etc/nixos/hardware-configuration_raid10_zfs.nix
             ./nixos/etc/nixos/mixins/host-desktop.nix
-            #stylix.nixosModules.stylix
 
             ./nixos/etc/nixos/mixins/blacklist.nix
             ./nixos/etc/nixos/mixins/bluetooth.nix
@@ -73,6 +77,7 @@
             ./nixos/etc/nixos/mixins/security.nix
             ./nixos/etc/nixos/mixins/server.nix
             ./nixos/etc/nixos/mixins/sound.nix
+            ./nixos/etc/nixos/mixins/theming.nix
             ./nixos/etc/nixos/mixins/ssh.nix
             ./nixos/etc/nixos/mixins/sync.nix
             ./nixos/etc/nixos/mixins/virt.nix
@@ -87,7 +92,6 @@
             ./nixos/etc/nixos/configuration.nix
             ./nixos/etc/nixos/hardware-configuration_sd_zfs.nix
             ./nixos/etc/nixos/mixins/host-laptop.nix
-            #stylix.nixosModules.stylix
 
             ./nixos/etc/nixos/mixins/blacklist.nix
             ./nixos/etc/nixos/mixins/bluetooth.nix
@@ -113,6 +117,7 @@
             ./nixos/etc/nixos/mixins/server.nix
             ./nixos/etc/nixos/mixins/sound.nix
             ./nixos/etc/nixos/mixins/ssh.nix
+            ./nixos/etc/nixos/mixins/theming.nix
             ./nixos/etc/nixos/mixins/sync.nix
             ./nixos/etc/nixos/mixins/virt.nix
 
