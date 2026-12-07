@@ -3,8 +3,8 @@
   ...
 }:
 let
-  uvtools = import ./custom-packages/uvtools/uvtools_appimage.nix { inherit pkgs; };
-  lychee-slicer = import ./custom-packages/lychee.nix { inherit pkgs; };
+  # uvtools = import ./custom-packages/uvtools/uvtools_appimage.nix { inherit pkgs; };
+  # lychee-slicer = import ./custom-packages/lychee.nix { inherit pkgs; };
   qq = import ./custom-packages/org-agenda-cli.nix { inherit pkgs; };
 
   unstable = import <nixos-unstable> {
@@ -29,11 +29,11 @@ in
     startWhenNeeded = true;
     tempDir = "/tmp";
     drivers = [
-      pkgs.canon-cups-ufr2
+      # pkgs.canon-cups-ufr2
       pkgs.canon-capt
       pkgs.gutenprintBin
       pkgs.gutenprint
-      pkgs.hplipWithPlugin
+      # pkgs.hplipWithPlugin
     ];
   };
   # scanner support
@@ -45,12 +45,12 @@ in
     ];
   };
   environment.systemPackages = with pkgs; [
-    sane-frontends
     libinsane
     ink
 
     prusa-slicer
     uvtools
+    lycheeslicer
     # paperwork
     qq
   ];

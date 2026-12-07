@@ -16,6 +16,7 @@
     bat
     fd
     shellcheck
+    wl-clipboard
     # isd
     # ghostty
     # (pkgs.symlinkJoin {
@@ -496,7 +497,7 @@
     '';
     shellAliases = {
       ssh = "TERM=xterm-256color ssh";
-      l = "eza -a -1 -l -s time -r --git -h --icons auto";
+      l = "lsd --all --oneline --long --sort time --recursive --git --icon auto";
       traceroute = "mtr";
       ls = "lsd --icon auto";
       sl = "ls -lorths";

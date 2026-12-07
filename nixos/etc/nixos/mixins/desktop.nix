@@ -5,6 +5,7 @@
   ...
 }:
 {
+  services.bootvine.enable = true;
 
   programs.firefox = {
     enable = true;
@@ -88,18 +89,16 @@
       hunspell
       hunspellDicts.en_US
       hunspellDicts.de_AT
-      hunspellDicts.de_DE
       hunspellDicts.en_GB-large
       inkscape-with-extensions
 
       onlyoffice-desktopeditors
-      libreoffice
+      # libreoffice
 
       gnome-firmware
       gnome-tweaks
       gnomeExtensions.dash-to-panel
       gnomeExtensions.night-theme-switcher
-      gnome-randr
 
       # KDE Utilities
       # xdg-desktop-portal
@@ -123,31 +122,8 @@
 
       mpv
       yt-dlp
-      hledger
-      hledger-fmt
-      hledger-utils
 
       calibre
-      mtpfs
-      libmtp
-      android-file-transfer
     ];
-    sessionVariables = {
-      # NIXOS_OZONE_WL = "1";
-      # WLR_NO_HARDWARE_CURSORS = "1";
-    };
-    variables = {
-      # XCURSOR_SIZE = "24";
-      # XDG_CURRENT_DESKTOP = "Hyprland";
-      # XDG_SESSION_TYPE = "wayland";
-      # XDG_SESSION_DESKTOP = "Hyprland";
-      # GDK_BACKEND = "wayland,x11";
-      # QT_QPA_PLATFORM = "wayland;xcb";
-      # QT_AUTO_SCREEN_SCALE_FACTOR = "1";
-      # QT_WAYLAND_DISABLE_WINDOWDECORATION = "1";
-      # OZONE_PLATFORM = "wayland";
-      # SDL_VIDEODRIVER = "wayland";
-      # ROC_ENABLE_PRE_VEGA = "1";
-    };
   };
 }

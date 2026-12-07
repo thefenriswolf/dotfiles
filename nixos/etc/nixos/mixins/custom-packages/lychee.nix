@@ -10,14 +10,14 @@ let
 in
 pkgs.appimageTools.wrapType2 {
   inherit pname version src;
-  extraPkgs = pkgs: [
+  extraPkgs = [
     pkgs.libxshmfence
     pkgs.autoPatchelfHook
     pkgs.asar
     pkgs.unzip
     (pkgs.buildPackages.wrapGAppsHook3.override { inherit (pkgs.buildPackages) makeWrapper; })
   ];
-  extraLibraries = pkgs: [ pkgs.libxshmfence ];
+  extraLibraries = [ pkgs.libxshmfence ];
   extraInstallCommands = ''
     install -m 444 -D ${appimageContents}/${pname}.desktop -t $out/share/applications
     substituteInPlace $out/share/applications/${pname}.desktop \

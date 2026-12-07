@@ -37,7 +37,7 @@
   # };
 
   environment.systemPackages = [
-    pkgs.catppuccin-gtk
+    pkgs.catppuccin
   ];
 
   fonts = {

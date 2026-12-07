@@ -55,7 +55,7 @@
       "rd.udev.log_level=3"
       "nohibernate"
       "acpi_backlight=native"
-      "mitigations=off"
+      # "mitigations=off"
     ];
     extraModprobeConfig = ''
       options iwlwifi 11n_disable=1

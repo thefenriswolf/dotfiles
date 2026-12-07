@@ -6,7 +6,7 @@ let
 in
 {
   environment.systemPackages = with pkgs; [
-    ltex-ls
+    ltex-ls-plus
     fd
     viu
     chafa
@@ -14,15 +14,6 @@ in
     ueberzugpp
 
     micro
-
-    # ((emacsPackagesFor emacs-nox).emacsWithPackages (
-    #   epkgs: with epkgs; [
-    #     org
-    #     nix-mode
-    #     evil
-    #   ]
-    # ))
-    #
 
     # shell
     shfmt

@@ -12,7 +12,7 @@
 {
   imports = [
     (modulesPath + "/installer/scan/not-detected.nix")
-    inputs.disko.nixosModules.disko
+    # inputs.disko.nixosModules.disko
   ];
 
   services.fwupd.enable = true;
@@ -55,7 +55,8 @@
     "nmi_watchdog=0"
     "rd.udev.log_level=3"
     "vmscape=ibpb"
-    "mitigations=off"
+    "trace_clock=global"
+    # "mitigations=off"
   ];
 
   # boot.kernelPackages = pkgs.linuxPackages_7_2;
