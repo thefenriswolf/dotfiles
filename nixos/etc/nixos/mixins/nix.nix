@@ -5,17 +5,16 @@
   ...
 }:
 {
-  services.tftpd = {
-    enable = false;
-    path = "/home/ro/Downloads/openwrt-tp-link";
-  };
+  # services.tftpd = {
+  #   enable = false;
+  #   path = "/home/ro/Downloads/openwrt-tp-link";
+  # };
+  # nixpkgs.config.permittedInsecurePackages = [
+  #   #   "pnpm-9.15.9"
+  # ];
+  # nix.sshServe.enable = false;
 
-  nixpkgs.config.permittedInsecurePackages = [
-    #   "pnpm-9.15.9"
-  ];
-
-  nix.sshServe.enable = true;
-
+  # nix copy --from ssh-ng://user@192.168.1.10 /run/current-system
   programs.nix-ld = {
     enable = true;
   };

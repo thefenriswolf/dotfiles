@@ -18,10 +18,10 @@
 
   services.flatpak = {
     enable = true;
-    update.auto = {
-      enable = true;
-      onCalendar = "weekly";
-    };
+    # update = {
+    #   onActivation = true;
+    #   auto.enable = false;
+    # };
     packages = [
       "re.sonny.Tangram"
       "com.github.tchx84.Flatseal"
@@ -30,7 +30,8 @@
     ];
   };
   systemd.services.flatpak-repo = {
-    wantedBy = [ "multi-user.target" ];
+    # wantedBy = [ "multi-user.target" ];
+    wants = [ "graphical.target" ];
     path = [ pkgs.flatpak ];
     script = ''
       flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
