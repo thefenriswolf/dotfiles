@@ -5,14 +5,6 @@
   ...
 }:
 {
-  # services.tftpd = {
-  #   enable = false;
-  #   path = "/home/ro/Downloads/openwrt-tp-link";
-  # };
-  # nixpkgs.config.permittedInsecurePackages = [
-  #   #   "pnpm-9.15.9"
-  # ];
-  # nix.sshServe.enable = false;
 
   # nix copy --from ssh-ng://user@192.168.1.10 /run/current-system
   programs.nix-ld = {
@@ -34,7 +26,19 @@
       options = "--delete-older-than 7d";
     };
     settings = {
-      allowed-users = [ "@wheel" ];
+      substituters = [
+        "ssh-ng://ro@192.168.1.119?trusted=1"
+        "ssh-ng://ro@192.168.1.112?trusted=1"
+        "https://cache.nixos.org"
+      ];
+      trusted-users = [
+        "root"
+        "@wheel"
+      ];
+      allowed-users = [
+        "@wheel"
+        "root"
+      ];
       experimental-features = [
         "nix-command"
         "flakes"

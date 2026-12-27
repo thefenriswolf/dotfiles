@@ -51,7 +51,7 @@ in
     prusa-slicer
     uvtools
     lycheeslicer
-    # paperwork
+    paperwork
     qq
   ];
 }
